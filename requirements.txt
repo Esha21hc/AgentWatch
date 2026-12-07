@@ -1,0 +1,12 @@
+
+streamlit
+pandas
+numpy
+plotly
+mysql-connector-python
+ollama
+python-dotenv
+scikit-learn
+matplotlib
+seaborn
+
