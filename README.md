@@ -102,7 +102,7 @@ AgentWatch/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Esha21hc/AgentWatch.git
 cd AgentWatch
 ```
 
@@ -180,7 +180,5 @@ Open the local URL displayed in the terminal, usually:
 ## Author
 
 **Esha H Chhangani**
-
-BBA (Hons) Business Analytics | PES University
 
 Interested in Business Analytics, AI, Data Analytics, and Intelligent Automation.
